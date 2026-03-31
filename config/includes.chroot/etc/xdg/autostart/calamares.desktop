@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Exec=sudo calamares
+Name=Install LumOS

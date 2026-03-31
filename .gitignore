@@ -1,0 +1,5 @@
+*.iso
+binary/
+cache/
+chroot/
+tmp/

@@ -1,0 +1,10 @@
+#!/bin/sh
+lb config \
+ --distribution bookworm \
+ --debian-installer none \
+ --archive-areas "main contrib non-free non-free-firmware" \
+ --binary-images iso-hybrid \
+ --iso-application "LumOS" \
+ --iso-volume "LUMOS" \
+ --iso-publisher "Yash" \
+ --bootappend-live "boot=live components hostname=lumos username=yash"
